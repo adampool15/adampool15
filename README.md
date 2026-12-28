@@ -19,11 +19,7 @@
 
 ## Cómo trabajo
 
-```mermaid
-flowchart LR
-    A[Entender el proceso] --> B[Medir dónde se traba] --> C[Simplificar] --> D[Automatizar] --> E[Revisar resultados]
-    E -.-> A
-```
+**Entender** → **Medir** → **Simplificar** → **Automatizar** → **Revisar**, y se repite el ciclo.
 
 ## Proyecto destacado
 
