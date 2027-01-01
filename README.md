@@ -51,7 +51,7 @@ Además, el seguimiento de siniestros pasó de un Excel a un sistema tipo CRM, c
 
 ## Apps open source
 
-- [Translate Anything](https://github.com/adampool15/translate-anything): traduce lo que estás viendo, con app de escritorio y extensión de navegador.
+- [Tradúcelo](https://github.com/adampool15/traducelo): traduce lo que estás viendo, con app de escritorio y extensión de navegador.
 - [Descárgalo](https://github.com/adampool15/descargalo): descarga video, audio, imágenes y texto, con app para Windows y macOS y extensión.
 
 ## Hablemos
