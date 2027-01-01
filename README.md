@@ -4,16 +4,19 @@
 
 **Convierto procesos manuales en flujos más simples con automatización e inteligencia artificial.**
 
+[![Mi web](https://img.shields.io/badge/Mi_web-diesan.pages.dev-D69A57?style=for-the-badge)](https://diesan.pages.dev)
+[![CV](https://img.shields.io/badge/CV-Ver_y_descargar-4A1F29?style=for-the-badge)](https://diesan.pages.dev/cv/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/diego-sanchez-pm-ia)
-[![Todos mis enlaces](https://img.shields.io/badge/Todos_mis_enlaces-Contacto-8A4B2A?style=for-the-badge)](https://diegosanchezch.vercel.app)
+[![Todos mis enlaces](https://img.shields.io/badge/Todos_mis_enlaces-Contacto-8A4B2A?style=for-the-badge)](https://diesan.pages.dev/enlaces/)
 [![Instagram](https://img.shields.io/badge/Instagram-Seguir-A8235F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/diegosanchez.ch/)
 
 </div>
 
 ## Sobre mí
 
-- Analista de automatización y mejora de procesos en un proveedor de seguros
-- Estudiante de Arquitectura
+- Analista de automatización y mejora de procesos en Arca Corredores de Seguros y Sugar Asesores
+- Bachiller en Ingeniería de Gestión Empresarial (UPC)
+- Busco puestos de procesos, automatización, proyectos o transformación digital
 - Intereses: gestión de proyectos, inteligencia artificial, automatización y mejora continua
 - Experiencia previa en una microempresa de créditos, clubes deportivos y radio
 
@@ -39,14 +42,16 @@ Además, el seguimiento de siniestros pasó de un Excel a un sistema tipo CRM, c
 
 **Entender** → **Medir** → **Simplificar** → **Automatizar** → **Revisar**, y se repite el ciclo.
 
-## Proyecto destacado
+## Apps open source
 
-### [Descárgalo](https://github.com/adampool15/descargalo) · open source
+### [Translate Anything](https://github.com/adampool15/translate-anything)
 
-Descargador de video, audio, imágenes y texto: aplicación de escritorio en Rust para Windows y extensión para Chrome y Brave.
+Traduce lo que estás viendo sin salir de donde estás: extensión para Brave, Chrome y Edge, y aplicación de escritorio en Rust. Sin anuncios, sin cuentas y sin telemetría.
 
-[Ver el código](https://github.com/adampool15/descargalo) · [Instalación y uso](https://github.com/adampool15/descargalo#readme)
+[Descargar](https://github.com/adampool15/translate-anything/releases/latest) · [Ver el código](https://github.com/adampool15/translate-anything)
 
-## Próximamente
+### [Descárgalo](https://github.com/adampool15/descargalo)
 
-Mi página web.
+Descarga video, audio, imágenes y texto: aplicación en Rust para Windows y macOS, con extensión para Brave y Chrome.
+
+[Descargar](https://github.com/adampool15/descargalo/releases/latest) · [Ver el código](https://github.com/adampool15/descargalo)
