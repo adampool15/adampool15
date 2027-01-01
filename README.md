@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Diego Sánchez, analista de automatización y mejora de procesos. Ciclo: entender, medir, simplificar, automatizar y revisar.">
+<img src="assets/nombre.svg" width="100%" alt="Diego Sánchez, analista de automatización y mejora de procesos. Bachiller en Ingeniería de Gestión Empresarial (UPC), Lima.">
 
 **Convierto procesos manuales en flujos más simples con automatización e inteligencia artificial.**
 
@@ -12,15 +12,24 @@
 
 </div>
 
-## Sobre mí
+## Quién soy
 
-- Analista de automatización y mejora de procesos en Arca Corredores de Seguros y Sugar Asesores
-- Bachiller en Ingeniería de Gestión Empresarial (UPC)
-- Busco puestos de procesos, automatización, proyectos o transformación digital
-- Intereses: gestión de proyectos, inteligencia artificial, automatización y mejora continua
-- Experiencia previa en una microempresa de créditos, clubes deportivos y radio
+<img src="assets/perfil.svg" width="100%" alt="Retrato en caracteres y ficha: analista de automatización y mejora de procesos en el sector seguros, bachiller en Ingeniería de Gestión Empresarial (UPC), becario de Beca 18, voluntario en PMI Lima Student Club. Busca puestos de procesos, automatización, proyectos o transformación digital.">
 
-## Resultados en automatización
+## Un proceso, antes y ahora
+
+<img src="assets/proceso.svg" width="100%" alt="Antes: llega el correo, se lee, se copia a Excel y se hace seguimiento a mano. Ahora: el registro es automático y el seguimiento va en un tablero tipo CRM.">
+
+## Cómo trabajo
+
+<img src="assets/ciclo.svg" width="100%" alt="Ciclo de mejora continua: entender, medir, simplificar, automatizar y revisar, con apoyo de IA.">
+
+## Resultados
+
+<img src="assets/resultados.svg" width="100%" alt="Tiempos aproximados antes y ahora en cuatro procesos.">
+
+<details>
+<summary>Ver la tabla completa</summary>
 
 | Proceso | Antes | Ahora | Tiempo ahorrado |
 |---|---|---|---|
@@ -34,11 +43,17 @@ Además, el seguimiento de siniestros pasó de un Excel a un sistema tipo CRM, c
 
 <sub>Tiempos aproximados, estimados según mi experiencia en la operación.</sub>
 
+</details>
+
 ## Herramientas
 
-<img src="assets/herramientas.svg" width="100%" alt="Automatización: Power Automate, Power Apps, AppSheet, n8n, Apps Script. Datos: SQL, PostgreSQL, SQLite, MySQL, Power BI, Python. Desarrollo: TypeScript, JavaScript, HTML, CSS. Con apoyo de IA: Claude Code, Codex, OpenCode, Cursor. Procesos y proyectos: BPMN 2.0, Bizagi, MS Project, Scrum, Kanban.">
+<img src="assets/herramientas.svg" width="100%" alt="automatizacion: Power Automate, Power Apps, AppSheet, n8n, Apps Script. datos: SQL, PostgreSQL, SQLite, MySQL, Power BI, Python. desarrollo: TypeScript, JavaScript, HTML, CSS. con-ia: Claude Code, Codex, OpenCode, Cursor. procesos: BPMN 2.0, Bizagi, MS Project, Scrum, Kanban">
 
 ## Apps open source
 
 - [Translate Anything](https://github.com/adampool15/translate-anything): traduce lo que estás viendo, con app de escritorio y extensión de navegador.
 - [Descárgalo](https://github.com/adampool15/descargalo): descarga video, audio, imágenes y texto, con app para Windows y macOS y extensión.
+
+## Hablemos
+
+[Web](https://diesan.pages.dev) · [Enlaces](https://diesan.pages.dev/enlaces/) · [LinkedIn](https://www.linkedin.com/in/diego-sanchez-pm-ia) · [Correo](mailto:diego-3-sanchez@hotmail.com) · [WhatsApp](https://wa.me/51921534284)
