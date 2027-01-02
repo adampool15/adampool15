@@ -56,4 +56,4 @@ Además, el seguimiento de siniestros pasó de un Excel a un sistema tipo CRM, c
 
 ## Hablemos
 
-[Web](https://diesan.pages.dev) · [Enlaces](https://diesan.pages.dev/enlaces/) · [LinkedIn](https://www.linkedin.com/in/diego-sanchez-pm-ia) · [Correo](mailto:diego-3-sanchez@hotmail.com) · [WhatsApp](https://wa.me/51921534284)
+[Web](https://diesan.pages.dev) · [Enlaces](https://diesan.pages.dev/enlaces/) · [LinkedIn](https://www.linkedin.com/in/diego-sanchez-pm-ia) · [Correo](mailto:pool5sanchez@gmail.com) · [WhatsApp](https://wa.me/51932207622)
