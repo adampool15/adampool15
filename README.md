@@ -47,9 +47,11 @@ Además, el seguimiento de siniestros pasó de un Excel a un sistema tipo CRM, c
 
 </details>
 
+</details>
+
 ## Herramientas
 
-<img src="assets/herramientas.svg" width="100%" alt="automatizacion: Power Automate (RPA), Power Apps, AppSheet, n8n, Apps Script. datos: SQL, PostgreSQL, SQLite, MySQL, Power BI, Python. desarrollo: TypeScript, JavaScript, HTML, CSS. con-ia: Claude Code, Codex, OpenCode, Cursor. procesos: BPMN 2.0, Bizagi, MS Project, Scrum, Kanban">
+<img src="assets/herramientas.svg" width="100%" alt="automatizacion: Power Automate (RPA), Power Apps, AppSheet, n8n, Apps Script. datos: SQL, PostgreSQL, SQLite, MySQL, Power BI, Python. desarrollo: TypeScript, JavaScript, HTML, CSS. con-ia: Claude Code, Codex, OpenCode, Cursor. procesos: BPMN 2.0, Bizagi, PMBOK, MS Project, Scrum, Kanban">
 
 ## Apps open source
 
